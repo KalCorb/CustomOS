@@ -1,0 +1,15 @@
+*.exe
+*.previous
+*.download
+*.dpapi
+*.pfx
+*.key
+*.pdb
+*.lnk
+.test-*/
+Pins/
+build.ready
+release.txt
+README.txt
+*.writing
+

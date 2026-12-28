@@ -23,3 +23,4 @@ A normal launch checks the latest public GitHub release. The app verifies the re
 Run `Build.cmd` on Windows with .NET Framework 4.8. It compiles, runs the test harness and offscreen previews, then publishes locally. Close open CustomOS panels to allow a live handoff. Source builds use the same release channel, so change the feed and public key for a fork.
 
 For a new release, increment the assembly version in Startup.cs, run Build.cmd, then run Sign.ps1 with the matching private key on the maintainer's Windows account. Publish CustomOS.exe and release.txt together in a stable GitHub release. Never commit signing keys or personal settings.
+
